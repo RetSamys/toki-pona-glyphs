@@ -5,7 +5,7 @@ cartouche interpunct,ucsur,&#xF199C;
 cartouche colon,ucsur,&#xF199D;
 stacking combiner<br>(UCSUR only),ucsur,&#xF1995;
 cartouche tally marks,ucsur,&#xF199E;
-a,ucsur,&#xF1900;,a~,a4,a9,a13,a17,a21,a02,a03,seme&a2
+a,ucsur,&#xF1900;,a2,a4,a5,a6,a&a4,a7&a8,a7,a8,a10,a11,a12,a13,a14,a15,a16,a17,a18,a19,a20,a21,a~2,a2,a3&a6,a12&a16,a~,a9,a03,seme&a2,a3&a6,a2&a5,weka+a,a10&a14,weka+a2,a11&a15
 akesi,ucsur,&#xF1901;,akesi3,akesi2,akesiv,akesiv0,akesiv1
 ala,ucsur,&#xF1902;
 alasa,ucsur,&#xF1903;
@@ -136,7 +136,7 @@ n,ucsur,&#xF1986;,n~,n2,n4,n2~,n3~,n3,n4~,n~4,seme&n
 namako,ucsur,&#xF1978;,namako2
 soko,ucsur,&#xF1981;,soko2,soko3
 tonsi,ucsur,&#xF197E;,tonsi2,tonsi3,tonsi4
-epiku,ucsur,&#xF1983;
+epiku,ucsur,&#xF1983;,epiku3
 jasima,ucsur,&#xF197F;
 linluwi,ucsur,&#xF19A4;,linluwi3,linluwi2
 majuna,ucsur,&#xF19A2;,majuna2,majuna01
@@ -331,17 +331,9 @@ we,,we,we2
 wi,,wi
 wiwi,,wiwi
 yutu,,yutu
-
-
-
-olinolin,,olin02,olin2,olin03,olin3
 ip,,ip
-Wasonawawasona,,Wasona,wawa&sona
-kokosilakala,,kokosila2+kala,kokosila2+kala2,kokosila2+kala
 epikuepiku,,epiku03,epiku3
-notdeftofu,,.notdef,tofu
 kijetenena,,kijetenena
-aa,,a2~,a~2,a02,a2,a&a4,a3&a6,a7&a8,a9&a13,a12&a16
 jeje,,je02,je2
 keke,,ke02,ke2
 kinkin,,kin02,kin2,kin03,kin3,kin04,kin4
@@ -387,11 +379,6 @@ kako,,kako
 situ,,situ
 majuke,,majuke
 tor,,tor
-aawekaa,,a2&a5,weka+a,a10&a14,weka+a2
-aaaaa,,a7,a&a&a&a,a8,a4&a4&a4&a4,a12,a9&a9&a9&a9,a16,a13&a13&a13&a13,a20,a17&a17&a17&a17
-allaemphasis,,all&a15,emphasis
-tannjamentionnja,,tan&nja,mention&nja
-njakannja,,nja&ka,nnja3
 sol,,sol
 omekalipu,,omekalipu
 omekalipo,,omekalipo2
